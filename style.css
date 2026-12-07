@@ -121,3 +121,102 @@ font-size: 36px;
 }
 
 }
+
+.fruit-section{
+    margin-bottom:70px;
+    padding: 10px;
+
+}
+
+.fruit-section h2{
+    text-align:center;
+    margin-bottom: 25px;
+}
+
+.fruit-list {
+    display:grid;
+    grid-template-columns:repeat(4, 180px);
+    gap:20px;
+    justify-content:center;
+}
+
+.fruit-card{
+    width:180px;
+    height:205px;
+    padding:15px;
+    text-align:center;
+    border-radius:10px;
+    color:white;
+    transition:0.2s;
+}
+
+.fruit-card img{
+    width:150px;
+    height:145px;
+    object-fit:contain;
+    display:block;
+    margin:auto;
+}
+
+.fruit-card h3{
+    margin-top:10px;
+    font-size:20px;
+}
+
+.fruit-section:nth-of-type(2) .fruit-card{
+    background:rgba(100, 100, 100, 0.85);
+}
+
+.fruit-section:nth-of-type(4) .fruit-card{
+    background:rgba(84, 55, 166, 0.85);
+}
+
+.fruit-section:nth-of-type(3) .fruit-card{
+    background:rgba(51, 138, 176, 0.85);
+}
+
+.fruit-section:nth-of-type(5) .fruit-card{
+    background:rgba(145, 44, 150, 0.85);
+}
+
+.fruit-section:nth-of-type(6) .fruit-card{
+    background:rgba(189, 55, 75, 0.85);
+}
+
+.fruit-card:hover {
+    transform: translateY(-5px);
+}
+
+.back-button {
+    display: block;
+    width: fit-content;
+    margin: 25px auto;
+    padding: 10px 18px;
+    color: white;
+    text-decoration: none;
+    background: rgba(0, 0, 0, 0.55);
+    border-radius: 6px;
+}
+
+.back-button:hover {
+    background: rgba(0, 0, 0, 0.75);
+}
+
+
+@media (max-width: 850px) {
+    .fruit-list {
+        grid-template-columns: repeat(3, 180px);
+    }
+}
+
+@media (max-width: 650px) {
+    .fruit-list {
+        grid-template-columns: repeat(2, 180px);
+    }
+}
+
+@media (max-width: 430px) {
+    .fruit-list {
+        grid-template-columns: 180px;
+    }
+}
