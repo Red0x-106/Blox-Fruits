@@ -220,3 +220,115 @@ font-size: 36px;
         grid-template-columns: 180px;
     }
 }
+
+.fighting-section {
+    margin-bottom: 120px;
+}
+
+.fighting-section h2 {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 35px;
+    letter-spacing: 2px;
+    text-shadow:
+        1px 1px 0 rgba(255, 255, 255, 0.25),
+        -1px -1px 0 rgba(0, 0, 0, 0.35);
+    opacity: 0.9;
+}
+
+
+.fighting-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+.fighting-card {
+    width: 300px;
+    min-height: 150px;
+    padding: 12px;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    color: white;
+    background: rgba(255, 255, 255, 0.12);
+
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 4px;
+
+    transition: 0.2s;
+}
+
+
+.fighting-card img {
+    width: 115px;
+    height: 115px;
+    object-fit: contain;
+}
+
+.fighting-card h3 {
+    margin: 0 0 8px 0;
+    font-size: 21px;
+}
+
+.fighting-card p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+
+.fighting-section:nth-of-type(2) h2 {
+    text-shadow:
+        2px 2px 0 rgba(180, 180, 180, 0.35),
+        -1px -1px 0 rgba(0, 0, 0, 0.4);
+}
+
+
+.fighting-section:nth-of-type(3) h2 {
+    text-shadow:
+        2px 2px 0 rgba(80, 150, 210, 0.4),
+        -1px -1px 0 rgba(0, 0, 0, 0.4);
+}
+
+.fighting-section:nth-of-type(4) h2 {
+    text-shadow:
+        2px 2px 0 rgba(180, 100, 200, 0.4),
+        -1px -1px 0 rgba(0, 0, 0, 0.4);
+}
+
+
+.fighting-section:nth-of-type(2) .fighting-card {
+    background: rgba(120, 120, 120, 0.20);
+}
+
+.fighting-section:nth-of-type(3) .fighting-card {
+    background: rgba(80, 130, 170, 0.20);
+}
+
+.fighting-section:nth-of-type(4) .fighting-card {
+    background: rgba(150, 100, 160, 0.20);
+}
+
+
+.fighting-card:hover {
+    transform: rotate(-1deg) translateY(-4px);
+    background: rgba(255, 255, 255, 0.18);
+}
+
+@media (max-width: 700px) {
+    .fighting-card {
+        width: 90%;
+    }
+}
+
+@media (max-width: 450px) {
+    .fighting-card {
+        flex-direction: column;
+        text-align: center;
+    }
+}
