@@ -4,7 +4,7 @@ This is a site related to blox fruits a game on Roblox. In this site you can exp
 swords.
 **this is the first version later i am gonna add more datials and finish the blank htmls**
 
-![Uploading image.png…]()
+<img width="1919" height="914" alt="image" src="https://github.com/user-attachments/assets/eeaed59e-1e13-4f84-8641-6b8009c59ea7" />
 
 
 ## what it has?
